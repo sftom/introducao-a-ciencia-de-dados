@@ -1,0 +1,12 @@
+numpy
+pandas
+requests
+beautifulsoup4
+lxml
+openpyxl
+matplotlib
+seaborn
+plotly
+ipywidgets
+jupyterlab
+nbformat

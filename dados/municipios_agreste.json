@@ -1,0 +1,2842 @@
+[
+  {
+    "id": 2600302,
+    "nome": "Agrestina",
+    "microrregiao": {
+      "id": 26012,
+      "nome": "Brejo Pernambucano",
+      "mesorregiao": {
+        "id": 2603,
+        "nome": "Agreste Pernambucano",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    },
+    "regiao-imediata": {
+      "id": 260009,
+      "nome": "Caruaru",
+      "regiao-intermediaria": {
+        "id": 2602,
+        "nome": "Caruaru",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": 2600500,
+    "nome": "Águas Belas",
+    "microrregiao": {
+      "id": 26007,
+      "nome": "Vale do Ipanema",
+      "mesorregiao": {
+        "id": 2603,
+        "nome": "Agreste Pernambucano",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    },
+    "regiao-imediata": {
+      "id": 260010,
+      "nome": "Garanhuns",
+      "regiao-intermediaria": {
+        "id": 2602,
+        "nome": "Caruaru",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": 2600609,
+    "nome": "Alagoinha",
+    "microrregiao": {
+      "id": 26008,
+      "nome": "Vale do Ipojuca",
+      "mesorregiao": {
+        "id": 2603,
+        "nome": "Agreste Pernambucano",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    },
+    "regiao-imediata": {
+      "id": 260012,
+      "nome": "Belo Jardim ¿ Pesqueira",
+      "regiao-intermediaria": {
+        "id": 2602,
+        "nome": "Caruaru",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": 2600807,
+    "nome": "Altinho",
+    "microrregiao": {
+      "id": 26012,
+      "nome": "Brejo Pernambucano",
+      "mesorregiao": {
+        "id": 2603,
+        "nome": "Agreste Pernambucano",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    },
+    "regiao-imediata": {
+      "id": 260009,
+      "nome": "Caruaru",
+      "regiao-intermediaria": {
+        "id": 2602,
+        "nome": "Caruaru",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": 2601003,
+    "nome": "Angelim",
+    "microrregiao": {
+      "id": 26011,
+      "nome": "Garanhuns",
+      "mesorregiao": {
+        "id": 2603,
+        "nome": "Agreste Pernambucano",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    },
+    "regiao-imediata": {
+      "id": 260010,
+      "nome": "Garanhuns",
+      "regiao-intermediaria": {
+        "id": 2602,
+        "nome": "Caruaru",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": 2601300,
+    "nome": "Barra de Guabiraba",
+    "microrregiao": {
+      "id": 26012,
+      "nome": "Brejo Pernambucano",
+      "mesorregiao": {
+        "id": 2603,
+        "nome": "Agreste Pernambucano",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    },
+    "regiao-imediata": {
+      "id": 260009,
+      "nome": "Caruaru",
+      "regiao-intermediaria": {
+        "id": 2602,
+        "nome": "Caruaru",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": 2601706,
+    "nome": "Belo Jardim",
+    "microrregiao": {
+      "id": 26008,
+      "nome": "Vale do Ipojuca",
+      "mesorregiao": {
+        "id": 2603,
+        "nome": "Agreste Pernambucano",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    },
+    "regiao-imediata": {
+      "id": 260012,
+      "nome": "Belo Jardim ¿ Pesqueira",
+      "regiao-intermediaria": {
+        "id": 2602,
+        "nome": "Caruaru",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": 2601904,
+    "nome": "Bezerros",
+    "microrregiao": {
+      "id": 26008,
+      "nome": "Vale do Ipojuca",
+      "mesorregiao": {
+        "id": 2603,
+        "nome": "Agreste Pernambucano",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    },
+    "regiao-imediata": {
+      "id": 260009,
+      "nome": "Caruaru",
+      "regiao-intermediaria": {
+        "id": 2602,
+        "nome": "Caruaru",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": 2602100,
+    "nome": "Bom Conselho",
+    "microrregiao": {
+      "id": 26011,
+      "nome": "Garanhuns",
+      "mesorregiao": {
+        "id": 2603,
+        "nome": "Agreste Pernambucano",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    },
+    "regiao-imediata": {
+      "id": 260010,
+      "nome": "Garanhuns",
+      "regiao-intermediaria": {
+        "id": 2602,
+        "nome": "Caruaru",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": 2602209,
+    "nome": "Bom Jardim",
+    "microrregiao": {
+      "id": 26010,
+      "nome": "Médio Capibaribe",
+      "mesorregiao": {
+        "id": 2603,
+        "nome": "Agreste Pernambucano",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    },
+    "regiao-imediata": {
+      "id": 260004,
+      "nome": "Limoeiro",
+      "regiao-intermediaria": {
+        "id": 2601,
+        "nome": "Recife",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": 2602308,
+    "nome": "Bonito",
+    "microrregiao": {
+      "id": 26012,
+      "nome": "Brejo Pernambucano",
+      "mesorregiao": {
+        "id": 2603,
+        "nome": "Agreste Pernambucano",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    },
+    "regiao-imediata": {
+      "id": 260009,
+      "nome": "Caruaru",
+      "regiao-intermediaria": {
+        "id": 2602,
+        "nome": "Caruaru",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": 2602407,
+    "nome": "Brejão",
+    "microrregiao": {
+      "id": 26011,
+      "nome": "Garanhuns",
+      "mesorregiao": {
+        "id": 2603,
+        "nome": "Agreste Pernambucano",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    },
+    "regiao-imediata": {
+      "id": 260010,
+      "nome": "Garanhuns",
+      "regiao-intermediaria": {
+        "id": 2602,
+        "nome": "Caruaru",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": 2602605,
+    "nome": "Brejo da Madre de Deus",
+    "microrregiao": {
+      "id": 26008,
+      "nome": "Vale do Ipojuca",
+      "mesorregiao": {
+        "id": 2603,
+        "nome": "Agreste Pernambucano",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    },
+    "regiao-imediata": {
+      "id": 260009,
+      "nome": "Caruaru",
+      "regiao-intermediaria": {
+        "id": 2602,
+        "nome": "Caruaru",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": 2602803,
+    "nome": "Buíque",
+    "microrregiao": {
+      "id": 26007,
+      "nome": "Vale do Ipanema",
+      "mesorregiao": {
+        "id": 2603,
+        "nome": "Agreste Pernambucano",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    },
+    "regiao-imediata": {
+      "id": 260011,
+      "nome": "Arcoverde",
+      "regiao-intermediaria": {
+        "id": 2602,
+        "nome": "Caruaru",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": 2603108,
+    "nome": "Cachoeirinha",
+    "microrregiao": {
+      "id": 26008,
+      "nome": "Vale do Ipojuca",
+      "mesorregiao": {
+        "id": 2603,
+        "nome": "Agreste Pernambucano",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    },
+    "regiao-imediata": {
+      "id": 260009,
+      "nome": "Caruaru",
+      "regiao-intermediaria": {
+        "id": 2602,
+        "nome": "Caruaru",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": 2603207,
+    "nome": "Caetés",
+    "microrregiao": {
+      "id": 26011,
+      "nome": "Garanhuns",
+      "mesorregiao": {
+        "id": 2603,
+        "nome": "Agreste Pernambucano",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    },
+    "regiao-imediata": {
+      "id": 260010,
+      "nome": "Garanhuns",
+      "regiao-intermediaria": {
+        "id": 2602,
+        "nome": "Caruaru",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": 2603306,
+    "nome": "Calçado",
+    "microrregiao": {
+      "id": 26011,
+      "nome": "Garanhuns",
+      "mesorregiao": {
+        "id": 2603,
+        "nome": "Agreste Pernambucano",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    },
+    "regiao-imediata": {
+      "id": 260010,
+      "nome": "Garanhuns",
+      "regiao-intermediaria": {
+        "id": 2602,
+        "nome": "Caruaru",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": 2603504,
+    "nome": "Camocim de São Félix",
+    "microrregiao": {
+      "id": 26012,
+      "nome": "Brejo Pernambucano",
+      "mesorregiao": {
+        "id": 2603,
+        "nome": "Agreste Pernambucano",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    },
+    "regiao-imediata": {
+      "id": 260009,
+      "nome": "Caruaru",
+      "regiao-intermediaria": {
+        "id": 2602,
+        "nome": "Caruaru",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": 2603702,
+    "nome": "Canhotinho",
+    "microrregiao": {
+      "id": 26011,
+      "nome": "Garanhuns",
+      "mesorregiao": {
+        "id": 2603,
+        "nome": "Agreste Pernambucano",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    },
+    "regiao-imediata": {
+      "id": 260010,
+      "nome": "Garanhuns",
+      "regiao-intermediaria": {
+        "id": 2602,
+        "nome": "Caruaru",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": 2603801,
+    "nome": "Capoeiras",
+    "microrregiao": {
+      "id": 26008,
+      "nome": "Vale do Ipojuca",
+      "mesorregiao": {
+        "id": 2603,
+        "nome": "Agreste Pernambucano",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    },
+    "regiao-imediata": {
+      "id": 260010,
+      "nome": "Garanhuns",
+      "regiao-intermediaria": {
+        "id": 2602,
+        "nome": "Caruaru",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": 2604106,
+    "nome": "Caruaru",
+    "microrregiao": {
+      "id": 26008,
+      "nome": "Vale do Ipojuca",
+      "mesorregiao": {
+        "id": 2603,
+        "nome": "Agreste Pernambucano",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    },
+    "regiao-imediata": {
+      "id": 260009,
+      "nome": "Caruaru",
+      "regiao-intermediaria": {
+        "id": 2602,
+        "nome": "Caruaru",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": 2604155,
+    "nome": "Casinhas",
+    "microrregiao": {
+      "id": 26009,
+      "nome": "Alto Capibaribe",
+      "mesorregiao": {
+        "id": 2603,
+        "nome": "Agreste Pernambucano",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    },
+    "regiao-imediata": {
+      "id": 260008,
+      "nome": "Surubim",
+      "regiao-intermediaria": {
+        "id": 2601,
+        "nome": "Recife",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": 2604700,
+    "nome": "Correntes",
+    "microrregiao": {
+      "id": 26011,
+      "nome": "Garanhuns",
+      "mesorregiao": {
+        "id": 2603,
+        "nome": "Agreste Pernambucano",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    },
+    "regiao-imediata": {
+      "id": 260010,
+      "nome": "Garanhuns",
+      "regiao-intermediaria": {
+        "id": 2602,
+        "nome": "Caruaru",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": 2604908,
+    "nome": "Cumaru",
+    "microrregiao": {
+      "id": 26010,
+      "nome": "Médio Capibaribe",
+      "mesorregiao": {
+        "id": 2603,
+        "nome": "Agreste Pernambucano",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    },
+    "regiao-imediata": {
+      "id": 260009,
+      "nome": "Caruaru",
+      "regiao-intermediaria": {
+        "id": 2602,
+        "nome": "Caruaru",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": 2605004,
+    "nome": "Cupira",
+    "microrregiao": {
+      "id": 26012,
+      "nome": "Brejo Pernambucano",
+      "mesorregiao": {
+        "id": 2603,
+        "nome": "Agreste Pernambucano",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    },
+    "regiao-imediata": {
+      "id": 260009,
+      "nome": "Caruaru",
+      "regiao-intermediaria": {
+        "id": 2602,
+        "nome": "Caruaru",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": 2605400,
+    "nome": "Feira Nova",
+    "microrregiao": {
+      "id": 26010,
+      "nome": "Médio Capibaribe",
+      "mesorregiao": {
+        "id": 2603,
+        "nome": "Agreste Pernambucano",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    },
+    "regiao-imediata": {
+      "id": 260004,
+      "nome": "Limoeiro",
+      "regiao-intermediaria": {
+        "id": 2601,
+        "nome": "Recife",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": 2605806,
+    "nome": "Frei Miguelinho",
+    "microrregiao": {
+      "id": 26009,
+      "nome": "Alto Capibaribe",
+      "mesorregiao": {
+        "id": 2603,
+        "nome": "Agreste Pernambucano",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    },
+    "regiao-imediata": {
+      "id": 260008,
+      "nome": "Surubim",
+      "regiao-intermediaria": {
+        "id": 2601,
+        "nome": "Recife",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": 2606002,
+    "nome": "Garanhuns",
+    "microrregiao": {
+      "id": 26011,
+      "nome": "Garanhuns",
+      "mesorregiao": {
+        "id": 2603,
+        "nome": "Agreste Pernambucano",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    },
+    "regiao-imediata": {
+      "id": 260010,
+      "nome": "Garanhuns",
+      "regiao-intermediaria": {
+        "id": 2602,
+        "nome": "Caruaru",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": 2606408,
+    "nome": "Gravatá",
+    "microrregiao": {
+      "id": 26008,
+      "nome": "Vale do Ipojuca",
+      "mesorregiao": {
+        "id": 2603,
+        "nome": "Agreste Pernambucano",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    },
+    "regiao-imediata": {
+      "id": 260009,
+      "nome": "Caruaru",
+      "regiao-intermediaria": {
+        "id": 2602,
+        "nome": "Caruaru",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": 2606507,
+    "nome": "Iati",
+    "microrregiao": {
+      "id": 26011,
+      "nome": "Garanhuns",
+      "mesorregiao": {
+        "id": 2603,
+        "nome": "Agreste Pernambucano",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    },
+    "regiao-imediata": {
+      "id": 260010,
+      "nome": "Garanhuns",
+      "regiao-intermediaria": {
+        "id": 2602,
+        "nome": "Caruaru",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": 2606705,
+    "nome": "Ibirajuba",
+    "microrregiao": {
+      "id": 26012,
+      "nome": "Brejo Pernambucano",
+      "mesorregiao": {
+        "id": 2603,
+        "nome": "Agreste Pernambucano",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    },
+    "regiao-imediata": {
+      "id": 260009,
+      "nome": "Caruaru",
+      "regiao-intermediaria": {
+        "id": 2602,
+        "nome": "Caruaru",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": 2607505,
+    "nome": "Itaíba",
+    "microrregiao": {
+      "id": 26007,
+      "nome": "Vale do Ipanema",
+      "mesorregiao": {
+        "id": 2603,
+        "nome": "Agreste Pernambucano",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    },
+    "regiao-imediata": {
+      "id": 260011,
+      "nome": "Arcoverde",
+      "regiao-intermediaria": {
+        "id": 2602,
+        "nome": "Caruaru",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": 2608008,
+    "nome": "Jataúba",
+    "microrregiao": {
+      "id": 26008,
+      "nome": "Vale do Ipojuca",
+      "mesorregiao": {
+        "id": 2603,
+        "nome": "Agreste Pernambucano",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    },
+    "regiao-imediata": {
+      "id": 260009,
+      "nome": "Caruaru",
+      "regiao-intermediaria": {
+        "id": 2602,
+        "nome": "Caruaru",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": 2608107,
+    "nome": "João Alfredo",
+    "microrregiao": {
+      "id": 26010,
+      "nome": "Médio Capibaribe",
+      "mesorregiao": {
+        "id": 2603,
+        "nome": "Agreste Pernambucano",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    },
+    "regiao-imediata": {
+      "id": 260004,
+      "nome": "Limoeiro",
+      "regiao-intermediaria": {
+        "id": 2601,
+        "nome": "Recife",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": 2608255,
+    "nome": "Jucati",
+    "microrregiao": {
+      "id": 26011,
+      "nome": "Garanhuns",
+      "mesorregiao": {
+        "id": 2603,
+        "nome": "Agreste Pernambucano",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    },
+    "regiao-imediata": {
+      "id": 260010,
+      "nome": "Garanhuns",
+      "regiao-intermediaria": {
+        "id": 2602,
+        "nome": "Caruaru",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": 2608305,
+    "nome": "Jupi",
+    "microrregiao": {
+      "id": 26011,
+      "nome": "Garanhuns",
+      "mesorregiao": {
+        "id": 2603,
+        "nome": "Agreste Pernambucano",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    },
+    "regiao-imediata": {
+      "id": 260010,
+      "nome": "Garanhuns",
+      "regiao-intermediaria": {
+        "id": 2602,
+        "nome": "Caruaru",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": 2608404,
+    "nome": "Jurema",
+    "microrregiao": {
+      "id": 26011,
+      "nome": "Garanhuns",
+      "mesorregiao": {
+        "id": 2603,
+        "nome": "Agreste Pernambucano",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    },
+    "regiao-imediata": {
+      "id": 260010,
+      "nome": "Garanhuns",
+      "regiao-intermediaria": {
+        "id": 2602,
+        "nome": "Caruaru",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": 2608602,
+    "nome": "Lagoa do Ouro",
+    "microrregiao": {
+      "id": 26011,
+      "nome": "Garanhuns",
+      "mesorregiao": {
+        "id": 2603,
+        "nome": "Agreste Pernambucano",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    },
+    "regiao-imediata": {
+      "id": 260010,
+      "nome": "Garanhuns",
+      "regiao-intermediaria": {
+        "id": 2602,
+        "nome": "Caruaru",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": 2608701,
+    "nome": "Lagoa dos Gatos",
+    "microrregiao": {
+      "id": 26012,
+      "nome": "Brejo Pernambucano",
+      "mesorregiao": {
+        "id": 2603,
+        "nome": "Agreste Pernambucano",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    },
+    "regiao-imediata": {
+      "id": 260009,
+      "nome": "Caruaru",
+      "regiao-intermediaria": {
+        "id": 2602,
+        "nome": "Caruaru",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": 2608800,
+    "nome": "Lajedo",
+    "microrregiao": {
+      "id": 26011,
+      "nome": "Garanhuns",
+      "mesorregiao": {
+        "id": 2603,
+        "nome": "Agreste Pernambucano",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    },
+    "regiao-imediata": {
+      "id": 260010,
+      "nome": "Garanhuns",
+      "regiao-intermediaria": {
+        "id": 2602,
+        "nome": "Caruaru",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": 2608909,
+    "nome": "Limoeiro",
+    "microrregiao": {
+      "id": 26010,
+      "nome": "Médio Capibaribe",
+      "mesorregiao": {
+        "id": 2603,
+        "nome": "Agreste Pernambucano",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    },
+    "regiao-imediata": {
+      "id": 260004,
+      "nome": "Limoeiro",
+      "regiao-intermediaria": {
+        "id": 2601,
+        "nome": "Recife",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": 2609105,
+    "nome": "Machados",
+    "microrregiao": {
+      "id": 26010,
+      "nome": "Médio Capibaribe",
+      "mesorregiao": {
+        "id": 2603,
+        "nome": "Agreste Pernambucano",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    },
+    "regiao-imediata": {
+      "id": 260004,
+      "nome": "Limoeiro",
+      "regiao-intermediaria": {
+        "id": 2601,
+        "nome": "Recife",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": 2609709,
+    "nome": "Orobó",
+    "microrregiao": {
+      "id": 26010,
+      "nome": "Médio Capibaribe",
+      "mesorregiao": {
+        "id": 2603,
+        "nome": "Agreste Pernambucano",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    },
+    "regiao-imediata": {
+      "id": 260004,
+      "nome": "Limoeiro",
+      "regiao-intermediaria": {
+        "id": 2601,
+        "nome": "Recife",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": 2610103,
+    "nome": "Palmeirina",
+    "microrregiao": {
+      "id": 26011,
+      "nome": "Garanhuns",
+      "mesorregiao": {
+        "id": 2603,
+        "nome": "Agreste Pernambucano",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    },
+    "regiao-imediata": {
+      "id": 260010,
+      "nome": "Garanhuns",
+      "regiao-intermediaria": {
+        "id": 2602,
+        "nome": "Caruaru",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": 2610202,
+    "nome": "Panelas",
+    "microrregiao": {
+      "id": 26012,
+      "nome": "Brejo Pernambucano",
+      "mesorregiao": {
+        "id": 2603,
+        "nome": "Agreste Pernambucano",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    },
+    "regiao-imediata": {
+      "id": 260009,
+      "nome": "Caruaru",
+      "regiao-intermediaria": {
+        "id": 2602,
+        "nome": "Caruaru",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": 2610301,
+    "nome": "Paranatama",
+    "microrregiao": {
+      "id": 26011,
+      "nome": "Garanhuns",
+      "mesorregiao": {
+        "id": 2603,
+        "nome": "Agreste Pernambucano",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    },
+    "regiao-imediata": {
+      "id": 260010,
+      "nome": "Garanhuns",
+      "regiao-intermediaria": {
+        "id": 2602,
+        "nome": "Caruaru",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": 2610509,
+    "nome": "Passira",
+    "microrregiao": {
+      "id": 26010,
+      "nome": "Médio Capibaribe",
+      "mesorregiao": {
+        "id": 2603,
+        "nome": "Agreste Pernambucano",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    },
+    "regiao-imediata": {
+      "id": 260004,
+      "nome": "Limoeiro",
+      "regiao-intermediaria": {
+        "id": 2601,
+        "nome": "Recife",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": 2610806,
+    "nome": "Pedra",
+    "microrregiao": {
+      "id": 26007,
+      "nome": "Vale do Ipanema",
+      "mesorregiao": {
+        "id": 2603,
+        "nome": "Agreste Pernambucano",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    },
+    "regiao-imediata": {
+      "id": 260011,
+      "nome": "Arcoverde",
+      "regiao-intermediaria": {
+        "id": 2602,
+        "nome": "Caruaru",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": 2610905,
+    "nome": "Pesqueira",
+    "microrregiao": {
+      "id": 26008,
+      "nome": "Vale do Ipojuca",
+      "mesorregiao": {
+        "id": 2603,
+        "nome": "Agreste Pernambucano",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    },
+    "regiao-imediata": {
+      "id": 260012,
+      "nome": "Belo Jardim ¿ Pesqueira",
+      "regiao-intermediaria": {
+        "id": 2602,
+        "nome": "Caruaru",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": 2611200,
+    "nome": "Poção",
+    "microrregiao": {
+      "id": 26008,
+      "nome": "Vale do Ipojuca",
+      "mesorregiao": {
+        "id": 2603,
+        "nome": "Agreste Pernambucano",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    },
+    "regiao-imediata": {
+      "id": 260012,
+      "nome": "Belo Jardim ¿ Pesqueira",
+      "regiao-intermediaria": {
+        "id": 2602,
+        "nome": "Caruaru",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": 2611705,
+    "nome": "Riacho das Almas",
+    "microrregiao": {
+      "id": 26008,
+      "nome": "Vale do Ipojuca",
+      "mesorregiao": {
+        "id": 2603,
+        "nome": "Agreste Pernambucano",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    },
+    "regiao-imediata": {
+      "id": 260009,
+      "nome": "Caruaru",
+      "regiao-intermediaria": {
+        "id": 2602,
+        "nome": "Caruaru",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": 2612000,
+    "nome": "Sairé",
+    "microrregiao": {
+      "id": 26012,
+      "nome": "Brejo Pernambucano",
+      "mesorregiao": {
+        "id": 2603,
+        "nome": "Agreste Pernambucano",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    },
+    "regiao-imediata": {
+      "id": 260009,
+      "nome": "Caruaru",
+      "regiao-intermediaria": {
+        "id": 2602,
+        "nome": "Caruaru",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": 2612109,
+    "nome": "Salgadinho",
+    "microrregiao": {
+      "id": 26010,
+      "nome": "Médio Capibaribe",
+      "mesorregiao": {
+        "id": 2603,
+        "nome": "Agreste Pernambucano",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    },
+    "regiao-imediata": {
+      "id": 260004,
+      "nome": "Limoeiro",
+      "regiao-intermediaria": {
+        "id": 2601,
+        "nome": "Recife",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": 2612307,
+    "nome": "Saloá",
+    "microrregiao": {
+      "id": 26011,
+      "nome": "Garanhuns",
+      "mesorregiao": {
+        "id": 2603,
+        "nome": "Agreste Pernambucano",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    },
+    "regiao-imediata": {
+      "id": 260010,
+      "nome": "Garanhuns",
+      "regiao-intermediaria": {
+        "id": 2602,
+        "nome": "Caruaru",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": 2612406,
+    "nome": "Sanharó",
+    "microrregiao": {
+      "id": 26008,
+      "nome": "Vale do Ipojuca",
+      "mesorregiao": {
+        "id": 2603,
+        "nome": "Agreste Pernambucano",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    },
+    "regiao-imediata": {
+      "id": 260012,
+      "nome": "Belo Jardim ¿ Pesqueira",
+      "regiao-intermediaria": {
+        "id": 2602,
+        "nome": "Caruaru",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": 2612505,
+    "nome": "Santa Cruz do Capibaribe",
+    "microrregiao": {
+      "id": 26009,
+      "nome": "Alto Capibaribe",
+      "mesorregiao": {
+        "id": 2603,
+        "nome": "Agreste Pernambucano",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    },
+    "regiao-imediata": {
+      "id": 260009,
+      "nome": "Caruaru",
+      "regiao-intermediaria": {
+        "id": 2602,
+        "nome": "Caruaru",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": 2612703,
+    "nome": "Santa Maria do Cambucá",
+    "microrregiao": {
+      "id": 26009,
+      "nome": "Alto Capibaribe",
+      "mesorregiao": {
+        "id": 2603,
+        "nome": "Agreste Pernambucano",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    },
+    "regiao-imediata": {
+      "id": 260008,
+      "nome": "Surubim",
+      "regiao-intermediaria": {
+        "id": 2601,
+        "nome": "Recife",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": 2613008,
+    "nome": "São Bento do Una",
+    "microrregiao": {
+      "id": 26008,
+      "nome": "Vale do Ipojuca",
+      "mesorregiao": {
+        "id": 2603,
+        "nome": "Agreste Pernambucano",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    },
+    "regiao-imediata": {
+      "id": 260012,
+      "nome": "Belo Jardim ¿ Pesqueira",
+      "regiao-intermediaria": {
+        "id": 2602,
+        "nome": "Caruaru",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": 2613107,
+    "nome": "São Caitano",
+    "microrregiao": {
+      "id": 26008,
+      "nome": "Vale do Ipojuca",
+      "mesorregiao": {
+        "id": 2603,
+        "nome": "Agreste Pernambucano",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    },
+    "regiao-imediata": {
+      "id": 260009,
+      "nome": "Caruaru",
+      "regiao-intermediaria": {
+        "id": 2602,
+        "nome": "Caruaru",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": 2613206,
+    "nome": "São João",
+    "microrregiao": {
+      "id": 26011,
+      "nome": "Garanhuns",
+      "mesorregiao": {
+        "id": 2603,
+        "nome": "Agreste Pernambucano",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    },
+    "regiao-imediata": {
+      "id": 260010,
+      "nome": "Garanhuns",
+      "regiao-intermediaria": {
+        "id": 2602,
+        "nome": "Caruaru",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": 2613305,
+    "nome": "São Joaquim do Monte",
+    "microrregiao": {
+      "id": 26012,
+      "nome": "Brejo Pernambucano",
+      "mesorregiao": {
+        "id": 2603,
+        "nome": "Agreste Pernambucano",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    },
+    "regiao-imediata": {
+      "id": 260009,
+      "nome": "Caruaru",
+      "regiao-intermediaria": {
+        "id": 2602,
+        "nome": "Caruaru",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": 2613800,
+    "nome": "São Vicente Férrer",
+    "microrregiao": {
+      "id": 26010,
+      "nome": "Médio Capibaribe",
+      "mesorregiao": {
+        "id": 2603,
+        "nome": "Agreste Pernambucano",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    },
+    "regiao-imediata": {
+      "id": 260002,
+      "nome": "Goiana ¿ Timbaúba",
+      "regiao-intermediaria": {
+        "id": 2601,
+        "nome": "Recife",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": 2614501,
+    "nome": "Surubim",
+    "microrregiao": {
+      "id": 26009,
+      "nome": "Alto Capibaribe",
+      "mesorregiao": {
+        "id": 2603,
+        "nome": "Agreste Pernambucano",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    },
+    "regiao-imediata": {
+      "id": 260008,
+      "nome": "Surubim",
+      "regiao-intermediaria": {
+        "id": 2601,
+        "nome": "Recife",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": 2614709,
+    "nome": "Tacaimbó",
+    "microrregiao": {
+      "id": 26008,
+      "nome": "Vale do Ipojuca",
+      "mesorregiao": {
+        "id": 2603,
+        "nome": "Agreste Pernambucano",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    },
+    "regiao-imediata": {
+      "id": 260012,
+      "nome": "Belo Jardim ¿ Pesqueira",
+      "regiao-intermediaria": {
+        "id": 2602,
+        "nome": "Caruaru",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": 2615003,
+    "nome": "Taquaritinga do Norte",
+    "microrregiao": {
+      "id": 26009,
+      "nome": "Alto Capibaribe",
+      "mesorregiao": {
+        "id": 2603,
+        "nome": "Agreste Pernambucano",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    },
+    "regiao-imediata": {
+      "id": 260009,
+      "nome": "Caruaru",
+      "regiao-intermediaria": {
+        "id": 2602,
+        "nome": "Caruaru",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": 2615102,
+    "nome": "Terezinha",
+    "microrregiao": {
+      "id": 26011,
+      "nome": "Garanhuns",
+      "mesorregiao": {
+        "id": 2603,
+        "nome": "Agreste Pernambucano",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    },
+    "regiao-imediata": {
+      "id": 260010,
+      "nome": "Garanhuns",
+      "regiao-intermediaria": {
+        "id": 2602,
+        "nome": "Caruaru",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": 2615409,
+    "nome": "Toritama",
+    "microrregiao": {
+      "id": 26009,
+      "nome": "Alto Capibaribe",
+      "mesorregiao": {
+        "id": 2603,
+        "nome": "Agreste Pernambucano",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    },
+    "regiao-imediata": {
+      "id": 260009,
+      "nome": "Caruaru",
+      "regiao-intermediaria": {
+        "id": 2602,
+        "nome": "Caruaru",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": 2615805,
+    "nome": "Tupanatinga",
+    "microrregiao": {
+      "id": 26007,
+      "nome": "Vale do Ipanema",
+      "mesorregiao": {
+        "id": 2603,
+        "nome": "Agreste Pernambucano",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    },
+    "regiao-imediata": {
+      "id": 260011,
+      "nome": "Arcoverde",
+      "regiao-intermediaria": {
+        "id": 2602,
+        "nome": "Caruaru",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": 2616001,
+    "nome": "Venturosa",
+    "microrregiao": {
+      "id": 26007,
+      "nome": "Vale do Ipanema",
+      "mesorregiao": {
+        "id": 2603,
+        "nome": "Agreste Pernambucano",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    },
+    "regiao-imediata": {
+      "id": 260011,
+      "nome": "Arcoverde",
+      "regiao-intermediaria": {
+        "id": 2602,
+        "nome": "Caruaru",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": 2616183,
+    "nome": "Vertente do Lério",
+    "microrregiao": {
+      "id": 26009,
+      "nome": "Alto Capibaribe",
+      "mesorregiao": {
+        "id": 2603,
+        "nome": "Agreste Pernambucano",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    },
+    "regiao-imediata": {
+      "id": 260008,
+      "nome": "Surubim",
+      "regiao-intermediaria": {
+        "id": 2601,
+        "nome": "Recife",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": 2616209,
+    "nome": "Vertentes",
+    "microrregiao": {
+      "id": 26009,
+      "nome": "Alto Capibaribe",
+      "mesorregiao": {
+        "id": 2603,
+        "nome": "Agreste Pernambucano",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    },
+    "regiao-imediata": {
+      "id": 260008,
+      "nome": "Surubim",
+      "regiao-intermediaria": {
+        "id": 2601,
+        "nome": "Recife",
+        "UF": {
+          "id": 26,
+          "sigla": "PE",
+          "nome": "Pernambuco",
+          "regiao": {
+            "id": 2,
+            "sigla": "NE",
+            "nome": "Nordeste"
+          }
+        }
+      }
+    }
+  }
+]

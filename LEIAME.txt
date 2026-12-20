@@ -1,0 +1,29 @@
+INTRODUÇÃO À CIÊNCIA DE DADOS - MATERIAL COMPLEMENTAR
+Mariana Alves da Costa e Sérgio Francisco Tavares de Oliveira Mendonça
+
+CONTEÚDO
+  notebooks/      sete notebooks de laboratório, com células # TODO para completar
+  slides/         slides das aulas e roteiros dos laboratórios, em PDF, por capítulo
+  dados/          arquivos de dados e os scripts que coletam e preparam os dados
+  requirements.txt  bibliotecas usadas
+
+COMO USAR
+  Descompacte sem mudar a estrutura das pastas. As instruções para o Google Colab
+  e para o Jupyter local estão no Apêndice B do livro.
+
+FONTES DOS DADOS E LICENÇAS DE TERCEIROS
+  População e PIB: IBGE, API SIDRA e API de Localidades.
+  Clima: Open-Meteo (https://open-meteo.com), licença CC BY 4.0.
+  Página "Garanhuns": Wikipédia, licença CC BY-SA 4.0, cópia de 04/12/2026.
+  O arquivo dados/agreste_sujo_simulado.csv contém erros inseridos de propósito
+  para fins didáticos e não é dado oficial.
+
+LICENÇA DESTE MATERIAL
+  (c) 2027 Mariana Alves da Costa e Sérgio Francisco Tavares de Oliveira Mendonça.
+  Licença Creative Commons Atribuição-NãoComercial 4.0 Internacional (CC BY-NC 4.0):
+  https://creativecommons.org/licenses/by-nc/4.0/deed.pt-br
+  A licença não alcança os dados de terceiros citados acima, que seguem as
+  licenças das respectivas fontes. O livro tem todos os direitos reservados.
+
+DOI
+  https://doi.org/10.5281/zenodo.25434921

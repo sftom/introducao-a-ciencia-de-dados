@@ -1,0 +1,72 @@
+codigo_ibge,populacao,pib_mil_reais,municipio,microrregiao,populacao_ausente,pib_ausente
+2600302,23779,368076,Agrestina,Brejo Pernambucano,False,False
+2600500,41548,489637,Águas Belas,Vale do Ipanema,False,False
+2600609,13542,199751,Alagoinha,Vale do Ipojuca,False,False
+2600807,20674,302022,Altinho,Brejo Pernambucano,True,False
+2601003,10241,186927,Angelim,Garanhuns,False,False
+2601300,12263,197017,Barra de Guabiraba,Brejo Pernambucano,False,False
+2601706,79507,3429628,Belo Jardim,Vale do Ipojuca,False,False
+2601904,61694,1089685,Bezerros,Vale do Ipojuca,False,False
+2602100,44294,801671,Bom Conselho,Garanhuns,False,True
+2602209,37629,419042,Bom Jardim,Médio Capibaribe,False,False
+2602308,37474,736191,Bonito,Brejo Pernambucano,False,False
+2602407,9079,226948,Brejão,Garanhuns,False,False
+2602605,48648,530035,Brejo da Madre de Deus,Vale do Ipojuca,False,False
+2602803,52097,647063,Buíque,Vale do Ipanema,False,False
+2603108,19899,290338,Cachoeirinha,Vale do Ipojuca,False,False
+2603207,28827,503212,Caetés,Garanhuns,False,False
+2603306,11093,134331,Calçado,Garanhuns,False,False
+2603504,17419,209246,Camocim de São Félix,Brejo Pernambucano,True,False
+2603702,24329,364996,Canhotinho,Garanhuns,False,False
+2603801,18338,266090,Capoeiras,Vale do Ipojuca,False,False
+2604106,378048,11238434,Caruaru,Vale do Ipojuca,False,False
+2604155,12967,125631,Casinhas,Alto Capibaribe,False,False
+2604700,17131,211880,Correntes,Garanhuns,False,False
+2604908,15920,163890,Cumaru,Médio Capibaribe,False,False
+2605004,23518,355809,Cupira,Brejo Pernambucano,False,False
+2605400,21427,274542,Feira Nova,Médio Capibaribe,True,False
+2605806,13636,152032,Frei Miguelinho,Alto Capibaribe,False,False
+2606002,142506,3834635,Garanhuns,Garanhuns,False,False
+2606408,86516,1637743,Gravatá,Vale do Ipojuca,False,False
+2606507,17165,236013,Iati,Garanhuns,False,False
+2606705,7140,99153,Ibirajuba,Brejo Pernambucano,False,True
+2607505,32650,390249,Itaíba,Vale do Ipanema,False,False
+2608008,15843,192384,Jataúba,Vale do Ipojuca,False,False
+2608107,27725,354879,João Alfredo,Médio Capibaribe,False,False
+2608255,11517,142790,Jucati,Garanhuns,False,False
+2608305,15329,247150,Jupi,Garanhuns,False,False
+2608404,13648,146166,Jurema,Garanhuns,False,False
+2608602,11933,150180,Lagoa do Ouro,Garanhuns,False,False
+2608701,14076,168831,Lagoa dos Gatos,Brejo Pernambucano,False,False
+2608800,39582,706467,Lajedo,Garanhuns,False,False
+2608909,56510,991140,Limoeiro,Médio Capibaribe,True,False
+2609105,11333,271714,Machados,Médio Capibaribe,False,False
+2609709,21808,582870,Orobó,Médio Capibaribe,False,False
+2610103,7031,91362,Palmeirina,Garanhuns,False,False
+2610202,22991,239945,Panelas,Brejo Pernambucano,False,False
+2610301,12199,306364,Paranatama,Garanhuns,False,True
+2610509,28340,293500,Passira,Médio Capibaribe,False,False
+2610806,22795,426036,Pedra,Vale do Ipanema,False,False
+2610905,62722,1082144,Pesqueira,Vale do Ipojuca,False,False
+2611200,10500,132807,Poção,Vale do Ipojuca,False,False
+2611705,20639,289327,Riacho das Almas,Vale do Ipojuca,False,False
+2612000,10887,204199,Sairé,Brejo Pernambucano,False,False
+2612109,5727,76619,Salgadinho,Médio Capibaribe,True,False
+2612307,13836,251854,Saloá,Garanhuns,False,False
+2612406,18624,269694,Sanharó,Vale do Ipojuca,False,False
+2612505,98254,2125695,Santa Cruz do Capibaribe,Alto Capibaribe,False,False
+2612703,14013,151435,Santa Maria do Cambucá,Alto Capibaribe,False,False
+2613008,49449,1909078,São Bento do Una,Vale do Ipojuca,False,False
+2613107,37126,575982,São Caitano,Vale do Ipojuca,False,False
+2613206,23837,374387,São João,Garanhuns,False,False
+2613305,20037,258411,São Joaquim do Monte,Brejo Pernambucano,False,True
+2613800,16677,384212,São Vicente Férrer,Médio Capibaribe,False,False
+2614501,64120,1131954,Surubim,Alto Capibaribe,False,False
+2614709,13738,221749,Tacaimbó,Vale do Ipojuca,False,False
+2615003,24736,402088,Taquaritinga do Norte,Alto Capibaribe,False,False
+2615102,6513,91621,Terezinha,Garanhuns,False,False
+2615409,41137,812755,Toritama,Alto Capibaribe,True,False
+2615805,26937,275931,Tupanatinga,Vale do Ipanema,False,False
+2616001,17251,291065,Venturosa,Vale do Ipanema,False,False
+2616183,7558,93452,Vertente do Lério,Alto Capibaribe,False,False
+2616209,21959,228836,Vertentes,Alto Capibaribe,False,False

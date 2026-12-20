@@ -1,0 +1,26 @@
+{
+  "title": "Introdução à Ciência de Dados: material complementar",
+  "description": "Notebooks de laboratório, slides, roteiros e arquivos de dados que acompanham o livro Introdução à Ciência de Dados (Edição dos autores, Garanhuns, 2027). Os dados de terceiros seguem as licenças das respectivas fontes, indicadas em LEIAME.txt.",
+  "upload_type": "lesson",
+  "creators": [
+    {
+      "name": "Costa, Mariana Alves da",
+      "orcid": "0000-0001-7543-4645"
+    },
+    {
+      "name": "Mendonça, Sérgio Francisco Tavares de Oliveira",
+      "orcid": "0000-0002-0739-9339"
+    }
+  ],
+  "access_right": "open",
+  "license": "cc-by-nc-4.0",
+  "language": "por",
+  "keywords": [
+    "ciência de dados",
+    "Python",
+    "pandas",
+    "análise de dados",
+    "visualização",
+    "Agreste de Pernambuco"
+  ]
+}
