@@ -1,5 +1,6 @@
 # nunca publicar: fontes, provas, gabaritos e soluções
 *.md
+!/README.md
 *.tex
 *gabarit*
 *prova*
