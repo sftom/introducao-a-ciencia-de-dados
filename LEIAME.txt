@@ -26,4 +26,4 @@ LICENÇA DESTE MATERIAL
   licenças das respectivas fontes. O livro tem todos os direitos reservados.
 
 DOI
-  https://doi.org/10.5281/zenodo.25434921
+  https://doi.org/10.5281/zenodo.25436445

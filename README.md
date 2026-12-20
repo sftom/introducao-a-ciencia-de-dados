@@ -4,6 +4,8 @@ Material do livro **Introdução à Ciência de Dados**, de Mariana Alves da Cos
 
 Os laboratórios acompanham um projeto único: o perfil socioeconômico e climático dos municípios do Agreste de Pernambuco.
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25436445.svg)](https://doi.org/10.5281/zenodo.25436445)
+
 ## Conteúdo
 
 | Pasta ou arquivo | O que há |
